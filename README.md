@@ -1,28 +1,22 @@
-# Pack de design e motion
+# Design and motion skills
 
-Skills genéricas de design de interface e motion design, prontas para usar com o Claude Code
-(ou qualquer agente que leia `SKILL.md`). Feito só com conceitos e material público: sem marca,
-sem cliente, sem dado pessoal.
+Six interface design and motion skills for Claude Code, or any agent that reads `SKILL.md`. They are generic: no brand, no client and no personal data. The skills are written in Portuguese.
 
-## Como usar
+| Skill | What it is for |
+| --- | --- |
+| `design-system-contrato` | Write DESIGN.md as a contract: tokens, rules and what is not allowed |
+| `anti-slop-visual` | Remove the "made by AI" look from screens and text |
+| `linguagem-de-motion` | Define how things move: duration, easing, stagger and limits |
+| `motion-acessivel-e-leve` | Motion that respects `prefers-reduced-motion`, hides no content and stays light |
+| `revisao-antes-de-entregar` | Delivery checklist with measured proof: widths, contrast, weight and load time |
+| `briefing-de-design-para-ia` | How to ask an agent for a screen without getting the model's default look |
 
-1. Copie as pastas de `skills/` para `~/.claude/skills/` (pessoal) ou `.claude/skills/` (dentro de um projeto).
-2. Copie `templates/DESIGN.md` para a pasta `docs/` do projeto e preencha com a marca do projeto.
-3. Copie `templates/motion.tokens.js` para o código e ajuste os números ali, num lugar só.
+## Use
 
-## O que tem
+1. Copy the folders in `skills/` to `~/.claude/skills/`, or to `.claude/skills/` inside a project.
+2. Copy `templates/DESIGN.md` to the project's `docs/` folder and fill it in.
+3. Copy `templates/motion.tokens.js` to the code and adjust the numbers there.
 
-| Skill | Para que serve |
-|---|---|
-| `design-system-contrato` | Escrever o DESIGN.md como contrato: tokens, regras, o que é proibido |
-| `anti-slop-visual` | Tirar a "cara de feito por IA" de telas e textos |
-| `linguagem-de-motion` | Definir envelope de movimento: duração, easing, stagger, o que pode e o que não pode |
-| `motion-acessivel-e-leve` | Movimento que respeita `prefers-reduced-motion`, não esconde conteúdo e cabe no peso |
-| `revisao-antes-de-entregar` | Checklist de entrega com prova medida (larguras, contraste, peso, tempo real) |
-| `briefing-de-design-para-ia` | Como pedir uma tela ou animação para um agente sem receber o padrão do modelo |
+[REPOSITORIOS.md](REPOSITORIOS.md) lists public repositories and references to study.
 
-`REPOSITORIOS.md` lista repositórios e referências públicas para estudar, em ordem de rota.
-
-## Regra do pack
-
-O pack só leva conceito para dentro do projeto. Nada do projeto volta para o pack.
+[MIT](LICENSE)
